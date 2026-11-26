@@ -29,7 +29,7 @@ helm install myapp oci://ghcr.io/synkube/charts/app-starter --version 1.1.0 -f v
 
 ### [actions](https://github.com/synkube/actions)
 
-Reusable GitHub Actions and workflows: GitOps deploy, Docker build/push to GHCR, Trivy/KICS scans, ArgoCD diff preview, GitHub OIDC.
+Reusable GitHub Actions and workflows: Docker build/push to GHCR, Trivy/KICS scans, ArgoCD diff preview.
 
 ---
 
