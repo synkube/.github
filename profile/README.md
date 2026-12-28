@@ -80,7 +80,7 @@ Multi-account landing zone and EKS workload platform.
 | Repository | Purpose |
 | --- | --- |
 | [apps-go](https://github.com/synkube/apps-go) | Go services monorepo |
-| [apps-web](https://github.com/synkube/apps-web) | Web monorepo (Turborepo, pnpm, Next.js) |
+| [apps-web](https://github.com/bsgrigorov/apps-web) | Web monorepo (Turborepo, pnpm, Next.js) |
 | [apps-python](https://github.com/synkube/apps-python) | Python services monorepo |
 
 ---
